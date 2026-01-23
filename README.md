@@ -47,11 +47,9 @@
     <td valign="top" width="45%">
       <h2>🛠 TECH ARSENAL</h2>
       <div align="center">
-        <img src="https://skillicons.dev/icons?i=python,bash,linux,docker&perline=4" />
-        <br><br>
-        <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&perline=4" />
-        <br><br>
-        <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,figma,blender,ffmpeg,unity&perline=4" />
+        <a href="https://skillicons.dev">
+          <img src="https://skillicons.dev/icons?i=python,linux,docker,git,ps,pr,ae,blender&perline=4" />
+        </a>
       </div>
       <br>
       <h3>⚙️ DEPLOYMENT</h3>
