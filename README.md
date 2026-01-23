@@ -29,7 +29,7 @@
     <td valign="top" width="55%">
       <h2>👨‍💻 SYSTEM LOG</h2>
       <p>
-        I am a <b>Systems Architect</b> specialized in building autonomous media engines.
+        I am a <b>Systems Architect</b> specialized in building autonomous media engines. 
         My code runs 24/7, turning raw data into living narratives.
       </p>
       <br>
@@ -51,7 +51,7 @@
         <br><br>
         <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&perline=4" />
         <br><br>
-        <img src="https://skillicons.dev/icons?i=ffmpeg,ae,pr,ps&perline=4" />
+        <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,figma,blender,ffmpeg,unity&perline=4" />
       </div>
       <br>
       <h3>⚙️ DEPLOYMENT</h3>
@@ -76,4 +76,3 @@
   <br>
   <sub><i>"The revolution will be broadcasted, rendered in 1080p."</i></sub>
 </div>
-  
